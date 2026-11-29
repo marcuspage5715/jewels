@@ -23,7 +23,7 @@ import java.util.Locale;
 import java.util.Random;
 
 /**
- * Flash Columns. A stack of jewels fills the bottom of the well and one jewel
+ * Columns variant. A stack of jewels fills the bottom of the well and one jewel
  * flashes; clear it as fast as you can, then the next round stacks higher.
  */
 public class GameView extends View {
