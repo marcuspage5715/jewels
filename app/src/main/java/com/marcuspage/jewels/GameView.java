@@ -617,7 +617,7 @@ public class GameView extends View {
         paint.setShader(null);
 
         drawText(c, "JEWELS", cx, h * 0.205f, Math.min(w * 0.235f, h * 0.105f), 0xFFFFFFFF, tfBold, 0.14f, Paint.Align.CENTER);
-        drawText(c, "FLASH COLUMNS", cx, h * 0.252f, Math.min(w * 0.046f, h * 0.023f), 0xFF7FE3E8, tfLight, 0.36f, Paint.Align.CENTER);
+        drawText(c, "COLUMNS VARIANT", cx, h * 0.252f, Math.min(w * 0.046f, h * 0.023f), 0xFF7FE3E8, tfLight, 0.36f, Paint.Align.CENTER);
 
         // A row of jewels under the title.
         float g = Math.min(cell * 0.78f, w * 0.115f);
